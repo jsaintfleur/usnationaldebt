@@ -1,26 +1,26 @@
 model_id,model_name,role,horizon_quarters,n_forecasts,mae_usd,rmse_usd,mape_pct,smape_pct,mase,bias_usd,production
-naive-last,"Last observed value",baseline,1,161,238721354037,417918973238,1.887,1.916,3.0765,-232767590062,no
-naive-last,"Last observed value",baseline,4,158,927347003769,1302990222156,7.071,7.399,12.2164,-925905548073,no
-naive-last,"Last observed value",baseline,20,142,4424924176876,5625967871238,29.811,35.726,67.9592,-4424924176876,no
-naive-drift,"Last value + average historical drift",baseline,1,161,194949724833,368820771554,1.433,1.451,2.4096,-165151299413,no
-naive-drift,"Last value + average historical drift",baseline,4,158,677069623617,1049176250744,4.881,5.059,8.6635,-662407014610,no
-naive-drift,"Last value + average historical drift",baseline,20,142,3296471449022,4448640690941,20.654,23.739,49.0746,-3278190718634,no
-naive-last-growth,"Last observed quarterly growth rate",baseline,1,161,197773324561,451160540070,1.293,1.295,2.2611,6260877774,no
-naive-last-growth,"Last observed quarterly growth rate",baseline,4,158,682792205134,1636125737197,4.085,4.032,7.6938,28545655716,no
-naive-last-growth,"Last observed quarterly growth rate",baseline,20,142,5426598355380,27966257078508,26.995,21.228,65.4867,2406825786338,no
-mean-log-growth,"Historical average growth (full sample)",candidate,1,161,154787029465,305929303101,1.107,1.107,1.8849,34816711606,yes
-mean-log-growth,"Historical average growth (full sample)",candidate,4,158,406628764054,641554597904,3.151,3.128,5.4650,138624863596,yes
-mean-log-growth,"Historical average growth (full sample)",candidate,20,142,1542662469688,1978223155811,13.509,12.431,26.2342,775374602476,yes
-cagr-5y,"Trailing 5-year CAGR",candidate,1,161,156186786653,320137321992,1.087,1.090,1.8678,13243698566,no
-cagr-5y,"Trailing 5-year CAGR",candidate,4,158,444248742263,752325567920,3.354,3.361,5.8601,59267210729,no
-cagr-5y,"Trailing 5-year CAGR",candidate,20,142,2616493291884,3363752140942,19.536,18.690,41.2145,181980500354,no
-cagr-10y,"Trailing 10-year CAGR",candidate,1,161,157335016477,311496563789,1.151,1.153,1.9530,9894265244,no
-cagr-10y,"Trailing 10-year CAGR",candidate,4,158,436428613966,693259962053,3.590,3.586,6.1589,39116202155,no
-cagr-10y,"Trailing 10-year CAGR",candidate,20,142,2149311546581,2664663192684,19.163,17.978,38.2489,441637836009,no
-linear-trend-10y,"Linear trend (10-year window)",candidate,1,161,706068116034,1034930422619,5.741,5.921,9.2847,-472606273007,no
-linear-trend-10y,"Linear trend (10-year window)",candidate,4,158,991226854202,1413281795761,7.766,8.092,13.3774,-685523964813,no
-linear-trend-10y,"Linear trend (10-year window)",candidate,20,142,2455948979321,3382489292810,17.053,18.985,39.2569,-2054779479145,no
-exp-trend-10y,"Exponential trend (log-linear, 10-year window)",candidate,1,161,783949355467,1053626258469,6.497,6.435,10.5502,41883786886,no
-exp-trend-10y,"Exponential trend (log-linear, 10-year window)",candidate,4,158,1099885459975,1423793340581,9.033,8.886,15.3358,65016951104,no
-exp-trend-10y,"Exponential trend (log-linear, 10-year window)",candidate,20,142,2997889069336,3632129033901,25.003,23.143,50.6878,612711075279,no
-# validation: rolling-origin walk-forward, 161 origins, min train 80 quarters, data through 2026-06-30
+naive-last,"Last observed value",baseline,1,162,241626944444,420338971437,1.886,1.915,3.0838,-235709932099,no
+naive-last,"Last observed value",baseline,4,159,937453452830,1314343542360,7.066,7.394,12.2385,-936021062893,no
+naive-last,"Last observed value",baseline,20,143,4476098874940,5691615043970,29.807,35.716,68.1102,-4476098874940,no
+naive-drift,"Last value + average historical drift",baseline,1,162,197122964532,370183934352,1.433,1.451,2.4149,-167508480009,no
+naive-drift,"Last value + average historical drift",baseline,4,159,684805685333,1056750777539,4.880,5.058,8.6835,-670235293993,no
+naive-drift,"Last value + average historical drift",baseline,20,143,3337829417595,4499474439251,20.670,23.754,49.2227,-3319676524482,no
+naive-last-growth,"Last observed quarterly growth rate",baseline,1,162,198456303908,450418183712,1.290,1.291,2.2586,4318428043,no
+naive-last-growth,"Last observed quarterly growth rate",baseline,4,159,702109489369,1657924926000,4.118,4.063,7.7920,51977698123,no
+naive-last-growth,"Last observed quarterly growth rate",baseline,20,143,5484318005098,27891773140249,27.044,21.366,65.7584,2294326946818,no
+mean-log-growth,"Historical average growth (full sample)",candidate,1,162,154364727148,305059105537,1.101,1.102,1.8764,35134966807,yes
+mean-log-growth,"Historical average growth (full sample)",candidate,4,159,407866376015,641321778904,3.141,3.118,5.4542,141548034680,yes
+mean-log-growth,"Historical average growth (full sample)",candidate,20,143,1548703498641,1981539766585,13.457,12.385,26.1791,786781280850,yes
+cagr-5y,"Trailing 5-year CAGR",candidate,1,162,155618373555,319187452177,1.081,1.084,1.8586,12766244470,no
+cagr-5y,"Trailing 5-year CAGR",candidate,4,159,441878126042,749975036013,3.334,3.341,5.8258,59317862001,no
+cagr-5y,"Trailing 5-year CAGR",candidate,20,143,2606021219134,3353276003633,19.418,18.578,40.9859,188532992580,no
+cagr-10y,"Trailing 10-year CAGR",candidate,1,162,156374226336,310533694675,1.144,1.146,1.9411,9822775868,no
+cagr-10y,"Trailing 10-year CAGR",candidate,4,159,435653567488,691522671026,3.573,3.568,6.1324,40839975878,no
+cagr-10y,"Trailing 10-year CAGR",candidate,20,143,2139580282433,2656085796179,19.042,17.866,38.0219,433250573005,no
+linear-trend-10y,"Linear trend (10-year window)",candidate,1,162,704711716679,1032438549202,5.713,5.892,9.2454,-472690996141,no
+linear-trend-10y,"Linear trend (10-year window)",candidate,4,159,991758973411,1411411615503,7.734,8.058,13.3353,-687978743704,no
+linear-trend-10y,"Linear trend (10-year window)",candidate,20,143,2492092742005,3430415487405,17.067,18.999,39.3891,-2093728622950,no
+exp-trend-10y,"Exponential trend (log-linear, 10-year window)",candidate,1,162,787138361761,1055327850283,6.477,6.415,10.5333,49653444838,no
+exp-trend-10y,"Exponential trend (log-linear, 10-year window)",candidate,4,159,1100721680367,1422672493732,8.996,8.849,15.2875,72361778471,no
+exp-trend-10y,"Exponential trend (log-linear, 10-year window)",candidate,20,143,3006584794946,3636743907141,24.902,23.059,50.5596,578766397609,no
+# validation: rolling-origin walk-forward, 162 origins, min train 80 quarters, data through 2026-09-30

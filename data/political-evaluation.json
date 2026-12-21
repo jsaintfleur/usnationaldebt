@@ -1,6 +1,6 @@
 {
   "version": "pol-2026-09-30",
-  "generatedAt": "2026-12-15T09:34:07.616Z",
+  "generatedAt": "2026-12-21T20:51:29.869Z",
   "dataThrough": "2026-09-30",
   "design": "annual fiscal-year debt growth (log), 1901+; ridge (lambda=1) walk-forward, one-year-ahead, min 40 training years; political features known ex ante",
   "featureSets": {
